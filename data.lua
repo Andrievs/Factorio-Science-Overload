@@ -1,17 +1,18 @@
+
 local base_packs = {
-    {type = "tool", name = "automation-science-pack",   amount = 1},
-    {type = "tool", name = "logistic-science-pack",     amount = 1},
-    {type = "tool", name = "military-science-pack",     amount = 1},
-    {type = "tool", name = "chemical-science-pack",     amount = 1},
-    {type = "tool", name = "production-science-pack",   amount = 1},
-    {type = "tool", name = "utility-science-pack",      amount = 1},
-    {type = "tool", name = "space-science-pack",        amount = 1},
+    {"automation-science-pack",  1},
+    {"logistic-science-pack",    1},
+    {"military-science-pack",    1},
+    {"chemical-science-pack",    1},
+    {"production-science-pack",  1},
+    {"utility-science-pack",     1},
+    {"space-science-pack",       1},
   }
   
-  local vulc  = {type = "tool", name = "metallurgic-science-pack",     amount = 1}
-  local fulg  = {type = "tool", name = "electromagnetic-science-pack",  amount = 1}
-  local gleba = {type = "tool", name = "agricultural-science-pack",     amount = 1}
-  local aquil = {type = "tool", name = "cryogenic-science-pack",        amount = 1}
+  local vulc  = {"metallurgic-science-pack",    1}
+  local fulg  = {"electromagnetic-science-pack", 1}
+  local gleba = {"agricultural-science-pack",    1}
+  local aquil = {"cryogenic-science-pack",       1}
   
   local function packs(...)
     local t = {}
@@ -37,7 +38,7 @@ local base_packs = {
       icon_size = 64,
       max_level = "infinite",
       unit = unit(packs(vulc)),
-      prerequisites = {"metallurgic-science-pack-1"},
+      prerequisites = {"metallurgic-science-pack"},
       effects = {},
     },
   
@@ -49,7 +50,7 @@ local base_packs = {
       icon_size = 64,
       max_level = "infinite",
       unit = unit(packs(vulc, fulg)),
-      prerequisites = {"metallurgic-science-pack-1", "electromagnetic-science-pack-1"},
+      prerequisites = {"metallurgic-science-pack", "electromagnetic-science-pack"},
       effects = {},
     },
   
@@ -61,7 +62,7 @@ local base_packs = {
       icon_size = 64,
       max_level = "infinite",
       unit = unit(packs(vulc, fulg, gleba)),
-      prerequisites = {"metallurgic-science-pack-1", "electromagnetic-science-pack-1", "agricultural-science-pack-1"},
+      prerequisites = {"metallurgic-science-pack", "electromagnetic-science-pack", "agricultural-science-pack"},
       effects = {},
     },
   
@@ -73,7 +74,7 @@ local base_packs = {
       icon_size = 64,
       max_level = "infinite",
       unit = unit(packs(vulc, fulg, gleba, aquil)),
-      prerequisites = {"metallurgic-science-pack-1", "electromagnetic-science-pack-1", "agricultural-science-pack-1", "cryogenic-science-pack-1"},
+      prerequisites = {"metallurgic-science-pack", "electromagnetic-science-pack", "agricultural-science-pack", "cryogenic-science-pack"},
       effects = {},
     },
   
@@ -85,7 +86,7 @@ local base_packs = {
       icon_size = 64,
       max_level = "infinite",
       unit = unit(packs(vulc, fulg, aquil)),
-      prerequisites = {"metallurgic-science-pack-1", "electromagnetic-science-pack-1", "cryogenic-science-pack-1"},
+      prerequisites = {"metallurgic-science-pack", "electromagnetic-science-pack", "cryogenic-science-pack"},
       effects = {},
     },
   })
