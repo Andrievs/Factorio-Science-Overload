@@ -1,0 +1,12 @@
+{
+    "name": "science-overload",
+    "version": "1.0.0",
+    "title": "Science Overload",
+    "author": "Andrievs",
+    "description": "Adds 5 infinite researches combining all base science packs with increasing numbers of planet-specific packs. Because why stop at purple?",
+    "dependencies": [
+      "base",
+      "space-age"
+    ],
+    "factorio_version": "2.0"
+  }
